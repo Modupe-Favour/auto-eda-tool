@@ -4,7 +4,7 @@ A Streamlit web app that instantly generates a full EDA report
 from any uploaded CSV file — no coding required.
 
 ## 🔗 Live Demo
-[Click here to view the live app](https://your-link.streamlit.app)
+[Click here to view the live app](https://auto-eda-tool-jh2rtugiahqth3pa9j4qct.streamlit.app/)
 
 ## 📌 Project Overview
 During my freelance work, I often spent the first 2–3 hours of
